@@ -1,0 +1,116 @@
+.heading{
+    margin-top: -8px;
+    text-align: center;
+    font-size: 50px;
+    padding: 0%;
+}
+.head{
+    text-align: center;
+    align-items: center;
+    display: inline-flex;
+    margin-left: 220px;
+    margin-bottom: 10px;
+}
+.logo{
+    position: relative;
+}
+.inf{
+    font-size: 10px;
+    opacity: 50%    ;
+}
+.about{
+    margin-top: -30px;
+    padding: 0%;
+    text-align: center;
+    font-size: 8px;
+}
+.hot-topics{
+    margin-top: -50px;
+    text-align: center;
+    font-size: 10px;
+    position: relative;
+    margin-top: 10px;
+}
+.obama{
+    margin-top: 3px;
+    display: inline-block;
+    padding: 4px;
+    padding-left: 40px;
+    width: 40%;
+    background-color: rgb(38, 132, 220);
+    color: rgb(252, 252, 252);
+    font-size: 16px;
+}
+.yuvraj{
+    margin-top: 3px;
+    display: inline-block;
+    padding: 4px;
+    padding-left: -40px;
+    padding-right:47px ;
+    width: 40%;
+    background-color: #df784f;
+    color: rgb(252, 252, 252);
+    font-size: 16px;
+}
+.obama-pic{
+    display: inline-block;
+    margin-left: -90px;
+    margin-top: -80px;
+    position: absolute;
+    
+}
+.yuvraj-pic{
+    position: absolute;
+    display: inline-block;
+     margin-left: -69px;
+    margin-top: -85px;
+}
+.num{
+    font-size: 22px;
+}
+.judgement{
+    width: 15%;
+    display: inline-block;
+    float: left;
+}
+.panel{
+    width: 30%;
+    display: inline-block;
+    float: left;
+    margin-left: 10px;
+    border: 2px dotted black;
+    padding: 6px;
+}
+#h2{
+    text-align: center;
+    margin-bottom: -15px;
+}
+.void{
+    text-align: center;
+    width: 20%;
+    display: inline-block;
+    float: left;
+    margin-left: 10px;
+    border: 2px solid black;
+}
+
+.judgement2{
+    width: 15%;
+    display: inline-block;
+    float: left;
+    margin-left: 10px;
+}
+.punjab{
+    position: absolute;
+    border: 2px solid black;
+    width: 15%;
+    margin-left: 1050px;
+}
+.last{
+    margin-top: 310px;
+    margin-left: 10px;
+}
+.hr{
+    
+    margin-top: -20px;
+}
